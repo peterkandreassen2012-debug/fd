@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ELON CALLS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: radial-gradient(circle at center, #020611 0%, #000000 100%);
+      --text: #00ffa2;
+      --accent: #09fbd3;
+      --glow: #00ffc8;
+      --shadow: rgba(0, 255, 170, 0.2);
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Press Start 2P', monospace;
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      position: relative;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: linear-gradient(rgba(0,255,170,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(0,255,170,0.05) 1px, transparent 1px);
+      background-size: 50px 50px;
+      z-index: 0;
+      animation: moveGrid 10s linear infinite;
+    }
+
+    @keyframes moveGrid {
+      0% { background-position: 0 0, 0 0; }
+      100% { background-position: 50px 50px, 50px 50px; }
+    }
+
+    .title h1 {
+      font-size: 50px;
+      text-shadow: 0 0 20px var(--glow), 0 0 40px var(--accent), 0 0 80px var(--accent);
+      margin-bottom: 40px;
+      animation: neonPulse 3s infinite alternate;
+    }
+
+    @keyframes neonPulse {
+      from { text-shadow: 0 0 20px var(--accent), 0 0 40px var(--glow); }
+      to { text-shadow: 0 0 30px var(--glow), 0 0 80px var(--accent); }
+    }
+
+    .avatar, .rocket {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin: 0 auto 40px auto;
+      border: 4px solid var(--accent);
+      box-shadow: 0 0 35px var(--accent), 0 0 80px var(--shadow);
+      transition: transform 0.4s ease;
+      position: relative;
+      z-index: 2;
+    }
+
+    .avatar:hover, .rocket:hover {
+      transform: scale(1.1) rotate(3deg);
+      box-shadow: 0 0 50px var(--glow), 0 0 100px var(--accent);
+    }
+
+    .avatar img, .rocket img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .links {
+      margin: 40px 0;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 2;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: var(--text);
+      padding: 12px 24px;
+      border: 2px solid var(--accent);
+      border-radius: 10px;
+      background: rgba(0, 255, 170, 0.05);
+      box-shadow: 0 0 15px var(--shadow);
+      transition: all 0.3s ease;
+    }
+
+    .links a:hover {
+      color: #000;
+      background: var(--accent);
+      border-color: var(--glow);
+      box-shadow: 0 0 30px var(--accent), 0 0 60px var(--glow);
+    }
+
+    .rocket {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+    }
+
+    .coming {
+      font-size: 28px;
+      color: var(--accent);
+      text-shadow: 0 0 10px var(--accent), 0 0 40px var(--glow);
+      margin-top: 100px;
+      animation: flickerText 3s infinite;
+      position: relative;
+      z-index: 2;
+    }
+
+    @keyframes flickerText {
+      0%, 18%, 22%, 25%, 53%, 57%, 100% {
+        opacity: 1;
+      }
+      20%, 24%, 55% {
+        opacity: 0.3;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .title h1 { font-size: 32px; }
+      .avatar, .rocket { width: 180px; height: 180px; }
+      .links { gap: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="title">
+      <h1>ELON CALLS</h1>
+    </div>
+
+    <div class="avatar">
+      <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHJtbzVhNjY1aXVnZXhkaTI0cjRqdmw3cXhmaHh4MzZ3aG92YjZrbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/m20ayq1TPYcgnWrXxa/giphy.gif" alt="Elon avatar">
+    </div>
+
+    <div class="links">
+      <a href="https://t.me/Elonsignals2" target="_blank">TELEGRAM</a>
+      <a href="https://x.com/CallsElon26433" target="_blank">TWITTER (X)</a>
+    </div>
+
+    <div class="rocket">
+      <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExajU4ZWFtYW9lc2R0ZGlyNXRoOXJoa2hna3RhcTl2enhmczdsdmxuNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HLtbZzc2n8GQDjItww/giphy.gif" alt="Elon rocket">
+    </div>
+
+    <div class="coming">MORE STUFF COMING<br>SOON</div>
+  </div>
+</body>
+</html>
